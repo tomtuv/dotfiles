@@ -46,9 +46,6 @@ bun_completions_file="$HOME/.bun/_bun"
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
-# fnm
-eval "$(fnm env --use-on-cd --shell zsh)"
-
 # pnpm
 export PNPM_HOME='/Users/thomastuvignon/Library/pnpm'
 case ":$PATH:" in
@@ -68,9 +65,6 @@ export CPPFLAGS="-I/opt/homebrew/opt/postgresql@17/include"
 # Console Ninja
 export PATH=~/.console-ninja/.bin:$PATH
 
-# Vite+ bin (https://viteplus.dev)
-. "$HOME/.vite-plus/env"
-
 # Added by Antigravity CLI installer
 export PATH="/Users/thomastuvignon/.local/bin:$PATH"
 
@@ -87,3 +81,9 @@ export PATH=/Users/thomastuvignon/.opencode/bin:$PATH
 # !! Contents within this block are managed by 'ghost-complete install' !!
 source '/Users/thomastuvignon/.config/ghost-complete/shell/ghost-complete.zsh'
 # <<< ghost-complete shell integration <<<
+
+# fnm
+FNM_PATH="/opt/homebrew/opt/fnm/bin"
+if [ -d "$FNM_PATH" ]; then
+  eval "$(fnm env --shell zsh)"
+fi
