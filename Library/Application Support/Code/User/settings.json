@@ -1,7 +1,4 @@
 {
-  "[astro]": {
-    "editor.defaultFormatter": "astro-build.astro-vscode",
-  },
   "[dockercompose]": {
     "editor.autoIndent": "advanced",
     "editor.defaultFormatter": "redhat.vscode-yaml",
@@ -43,10 +40,16 @@
   "[svelte]": {
     "editor.defaultFormatter": "svelte.svelte-vscode",
   },
+  "[xml]": {
+    "editor.defaultFormatter": "redhat.vscode-xml",
+  },
   "[zsh]": {
     "editor.defaultFormatter": "lumirelle.shell-format-rev",
   },
   "chat.checkpoints.showFileChanges": true,
+  "chat.defaultConfiguration": {
+    "approvals": "assisted",
+  },
   "chat.editing.explainChanges.enabled": true,
   "chat.experimental.incrementalRendering.enabled": true,
   "chat.mcp.gallery.enabled": true,
@@ -79,13 +82,16 @@
       "approveRequest": false,
       "approveResponse": true,
     },
+    "https://docs.astro.build": {
+      "approveRequest": true,
+      "approveResponse": false,
+    },
   },
   "chat.unifiedAgentsBar.enabled": true,
   "chat.useAgentSkills": true,
   "chat.viewProgressBadge.enabled": true,
   "chat.viewSessions.orientation": "stacked",
   "console-ninja.autoDisplayOutputPanel": false,
-  "console-ninja.featureSet": "Community",
   "console-ninja.showWelcomeMessageInTools": false,
   "console-ninja.showWhatsNew": false,
   "css.validate": false,
