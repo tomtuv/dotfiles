@@ -1,7 +1,7 @@
 [user]
 	name = Thomas Tuvignon
 	email = thomas.tuvignon@ultro.fr
-	signingkey = F2E9E6EF7221664F
+	signingkey = 406E97625595FC3C23B8126FAF0124C70D9BCEF6
 
 [core]
 	excludesFile = /Users/thomastuvignon/.gitignore
@@ -80,3 +80,6 @@
 
 [delta]
 	navigate = true
+	
+[gpg]
+	format = openpgp
