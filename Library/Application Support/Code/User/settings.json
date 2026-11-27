@@ -108,7 +108,6 @@
     "vue-html",
     "vue-postcss",
   ],
-  "cursor.cpp.disabledLanguages": ["plaintext", "scminput"],
   "diffEditor.ignoreTrimWhitespace": true,
   "editor.accessibilitySupport": "off",
   "editor.codeActionsOnSave": {
