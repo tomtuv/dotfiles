@@ -48,7 +48,7 @@
   },
   "chat.checkpoints.showFileChanges": true,
   "chat.defaultConfiguration": {
-    "approvals": "assisted",
+    "approvals": "assisted"
   },
   "chat.editing.explainChanges.enabled": true,
   "chat.experimental.incrementalRendering.enabled": true,
