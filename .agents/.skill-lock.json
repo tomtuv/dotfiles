@@ -67,13 +67,14 @@
       "updatedAt": "2026-10-27T11:13:30.223Z"
     },
     "content-modeling-best-practices": {
+      "commit": "ca04c57519a06ea82bb14050010e55bc9eb624c4",
       "installedAt": "2026-07-20T10:37:37.538Z",
-      "skillFolderHash": "a9cdf383668a8c38871f75e8ef34ece0bb0d2d7e",
+      "skillFolderHash": "9e01302849ced7a35f216eae9823a65c3e8cbc45",
       "skillPath": "skills/content-modeling-best-practices/SKILL.md",
       "source": "sanity-io/agent-toolkit",
       "sourceType": "github",
       "sourceUrl": "https://github.com/sanity-io/agent-toolkit.git",
-      "updatedAt": "2026-10-27T11:13:30.238Z"
+      "updatedAt": "2026-12-14T13:29:35.129Z"
     },
     "core-web-vitals": {
       "installedAt": "2026-07-24T09:17:52.736Z",
@@ -172,22 +173,24 @@
       "updatedAt": "2026-08-25T08:21:00.814Z"
     },
     "tdd": {
+      "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
       "installedAt": "2026-08-24T07:58:01.450Z",
-      "skillFolderHash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "skillFolderHash": "c1721392e602fd19c205036c1e79a375ffca7690",
       "skillPath": "skills/engineering/tdd/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-14T08:59:44.192Z"
+      "updatedAt": "2026-12-14T13:29:35.096Z"
     },
     "vercel-react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "installedAt": "2026-06-11T07:38:27.959Z",
-      "skillFolderHash": "343db72180d05814949fef7d46be96b5c6ee86b3",
+      "skillFolderHash": "a77b7afc12ff3069c9742c7e821e03657c1ebd39",
       "skillPath": "skills/react-best-practices/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "updatedAt": "2026-07-20T08:46:13.554Z"
+      "updatedAt": "2026-12-14T13:29:35.350Z"
     },
     "wait-what": {
       "installedAt": "2026-08-24T07:58:01.456Z",
