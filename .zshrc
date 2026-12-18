@@ -14,7 +14,6 @@ alias dotfiles="git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
 alias df="dotfiles"
 alias pn="pnpm"
 alias pnx="pnpx"
-alias h2='pn shopify hydrogen'
 
 # Environment variables
 export BAT_THEME="Sublime Snazzy"
