@@ -38,14 +38,14 @@
       "updatedAt": "2026-08-25T08:20:55.148Z"
     },
     "code-review": {
-      "commit": "3744ea927a04433bce380acf70dcb4e7aa18c217",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "installedAt": "2026-08-24T07:58:01.438Z",
-      "skillFolderHash": "6d6cf9478ad19b95ad74071570d8298edc748fcc",
+      "skillFolderHash": "a9a6c457e738cf5761263878fb5a85c80b464b62",
       "skillPath": "skills/engineering/code-review/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T09:33:25.523Z"
+      "updatedAt": "2026-12-18T19:44:12.903Z"
     },
     "codebase-design": {
       "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
@@ -95,13 +95,14 @@
       "updatedAt": "2026-10-14T08:59:37.238Z"
     },
     "find-skills": {
+      "commit": "97dc068369c333513f644050f39315cb745d73d4",
       "installedAt": "2026-06-11T07:38:35.390Z",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillFolderHash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-07-20T08:45:18.581Z"
+      "updatedAt": "2026-12-18T19:44:14.463Z"
     },
     "frontend-design": {
       "installedAt": "2026-06-23T09:06:11.319Z",
@@ -113,24 +114,24 @@
       "updatedAt": "2026-09-09T08:48:59.855Z"
     },
     "improve-codebase-architecture": {
-      "commit": "3744ea927a04433bce380acf70dcb4e7aa18c217",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "installedAt": "2026-08-24T07:58:01.447Z",
-      "skillFolderHash": "008e786d49ce1d7deac4d74ca3c39e95741d44a9",
+      "skillFolderHash": "613f044467ff738b3478f4bf1cdd876f34db7f74",
       "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T09:33:28.634Z"
+      "updatedAt": "2026-12-18T19:44:13.909Z"
     },
     "modern-web-guidance": {
-      "commit": "583b65a74d801452949eee62242c1e432b804b1e",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "installedAt": "2026-11-12T08:58:50.071Z",
-      "skillFolderHash": "ab1fd09aa5c32e4d395b4cedd2a6660d06caf098",
+      "skillFolderHash": "2b24eced9111ad682a74731e01e22ea9f4d939d7",
       "skillPath": "skills/modern-web-guidance/SKILL.md",
       "source": "GoogleChrome/modern-web-guidance",
       "sourceType": "github",
       "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
-      "updatedAt": "2026-12-08T09:13:22.139Z"
+      "updatedAt": "2026-12-18T19:44:15.272Z"
     },
     "performance": {
       "installedAt": "2026-07-24T09:17:52.736Z",
